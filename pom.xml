@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.4.5</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>io.github.spring-boot-mcp</groupId>
+    <artifactId>spring-boot-mcp-starter</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>Spring Boot MCP Starter</name>
+    <description>Spring Boot Starter for MCP Server with Streamable HTTP transport (spec 2025-11-25)</description>
+
+    <modules>
+        <module>mcp-core</module>
+        <module>mcp-spring-common</module>
+        <module>spring-boot-webmvc-mcp-starter</module>
+        <module>spring-boot-webflux-mcp-starter</module>
+        <module>spring-boot-webmvc-mcp-sample</module>
+        <module>spring-boot-webflux-mcp-sample</module>
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>io.github.spring-boot-mcp</groupId>
+                <artifactId>mcp-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.spring-boot-mcp</groupId>
+                <artifactId>mcp-spring-common</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.spring-boot-mcp</groupId>
+                <artifactId>spring-boot-webmvc-mcp-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.spring-boot-mcp</groupId>
+                <artifactId>spring-boot-webflux-mcp-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <configuration>
+                        <!-- Enable -parameters so method parameter names are available at runtime -->
+                        <compilerArgs>
+                            <arg>-parameters</arg>
+                        </compilerArgs>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>

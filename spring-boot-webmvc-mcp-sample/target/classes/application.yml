@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: webmvc-mcp-sample
+
+server:
+  port: 8082
+
+plugin:
+  mcp:
+    enable: true
+    server-name: calculator-mcp-server
+    server-version: 1.0.0
+    sse-timeout-seconds: 300
+    stateless: true
+
+logging:
+  level:
+    io.github.springbootmcp: DEBUG

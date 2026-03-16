@@ -1,0 +1,3 @@
+# Spring Boot MCP Starter — mcp-spring-common
+# Auto-configuration is declared in the individual starter modules via
+# META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports

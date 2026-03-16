@@ -1,0 +1,5 @@
+io\github\springbootmcp\autoconfigure\DefaultParamDescriptorResolver.class
+io\github\springbootmcp\autoconfigure\McpProperties.class
+io\github\springbootmcp\autoconfigure\McpScanner.class
+io\github\springbootmcp\autoconfigure\McpScanner$ParamDescriptorResolver.class
+io\github\springbootmcp\autoconfigure\SwaggerParamDescriptorResolver.class
